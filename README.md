@@ -1,6 +1,6 @@
 <div align="center">
   <img src="media/nebuladeck-logo.png" alt="NebulaDeck OS" width="128" />
-  <p><b>🌐 Idioma / Language:</b> <a href="README.md"><b>🇪🇸 Español</b></a> · <a href="README.en.md">🇺🇸 English</a></p>
+  <p><b>🌐 Idioma / Language:</b> <a href="README.md"><b>🇪🇸 Español</b></a> · <a href="README.en.md">🇺🇸 English</a> · <a href="README.pt.md">🇧🇷 Português</a></p>
   <h1>NebulaDeck OS — Consola Gamer Retro Multi-Plataforma</h1>
   <p><b>Tus clásicos retro en Windows PC y Android · +64.800 juegos en la nube · Salas Online 60 FPS con Chat de Voz · Cross-Save automático PC ↔ Celular</b></p>
 
