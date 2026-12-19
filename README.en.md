@@ -2,18 +2,18 @@
   <img src="media/nebuladeck-logo.png" alt="NebulaDeck OS" width="128" />
   <p><b>🌐 Language / Idioma:</b> <a href="README.md">🇪🇸 Español</a> · <a href="README.en.md"><b>🇺🇸 English</b></a> · <a href="README.pt.md">🇧🇷 Português</a></p>
   <h1>NebulaDeck OS — Cross-Platform Retro Gaming Console</h1>
-  <p><b>Play classics &amp; 3D Pinball on Windows PC &amp; Android · 75,340+ Cloud Library Titles across 46 Systems · Official Announcements · 60 FPS Voice Netplay · PC ↔ Mobile Cloud Cross-Save</b></p>
+  <p><b>Play classics &amp; 3D Pinball on Windows PC &amp; Android · 75,340+ Cloud Titles across 46 Systems · Official Announcements · 60 FPS Voice Netplay · PC ↔ Mobile Cloud Cross-Save</b></p>
 
   <p>
     <a href="https://github.com/NebulaDeck/NebulaDeck-OS/releases/latest">
-      <img src="https://img.shields.io/badge/Release-v5.3.0%20(Build%20526)-2563eb?style=for-the-badge" alt="Release v5.3.0" />
+      <img src="https://img.shields.io/badge/Release-v5.3.1%20(Build%20527)-2563eb?style=for-the-badge" alt="Release v5.3.1" />
     </a>
-    <a href="https://www.virustotal.com/gui/file/fe5cf81cfb3599c5c024138435e8baa7fca19337104e7d4e34e53cc0f3ecaaae">
-      <img src="https://img.shields.io/badge/VirusTotal-0%20Detections%20Verified-10b981?style=for-the-badge" alt="VirusTotal Verified" />
+    <a href="https://www.virustotal.com/gui/file/6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d">
+      <img src="https://img.shields.io/badge/VirusTotal-SHA--256%20Verified-10b981?style=for-the-badge" alt="VirusTotal Verified" />
     </a>
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0ea5e9?style=for-the-badge" alt="Windows 10/11 x64" />
     <img src="https://img.shields.io/badge/Android-8.0%E2%80%9315%20ARM64%20%26%20TV-22c55e?style=for-the-badge" alt="Android ARM64 & TV" />
-    <img src="https://img.shields.io/badge/Online%20Netplay-60%20FPS%20%2B%20Voice-f59e0b?style=for-the-badge" alt="Online 60 FPS + Voz" />
+    <img src="https://img.shields.io/badge/Online%20Netplay-60%20FPS%20%2B%20Voice-f59e0b?style=for-the-badge" alt="Online 60 FPS + Voice" />
   </p>
 
   <p>
@@ -29,7 +29,7 @@
 
 ## 🎮 What is NebulaDeck OS?
 
-**NebulaDeck OS (`v5.3.0`)** turns your **Windows 10/11 PC** and your **Android phone, tablet, handheld or Android TV** into a unified retro gaming &amp; 3D Pinball console **with zero manual core setup**, ready out of the box for Xbox, PlayStation, generic Bluetooth controllers, or ergonomic touch controls.
+**NebulaDeck OS (`v5.3.1`)** turns your **Windows 10/11 PC** and your **Android phone, tablet, handheld or Android TV** into a unified retro gaming &amp; 3D Pinball console **with zero manual core setup**, ready out of the box for Xbox, PlayStation, generic Bluetooth controllers, or ergonomic touch controls.
 
 This official repository distributes **verified compiled installers, documentation, and hashes only**. It does not contain proprietary backend source code, and **does not include or distribute ROMs, BIOS, or console encryption keys**.
 
@@ -70,7 +70,7 @@ Download titles &amp; 3D Pinball tables in **1 click** on Windows PC or queued s
 </p>
 
 - Start playing on your **Windows PC** and continue from the exact same save on your **Android device** (and back), keeping up to **5 rolling cloud backups**.
-- **Android → PC Library Sync:** pull titles already stored on your phone down to your Windows PC in 1 click.
+- **Mirror `PC ↔ Android` Library Sync:** new first-class **`📱 On my Android`** (PC) and **`💻 On my PC`** (Android) tabs with **`⬇️ Download All`** and automatic post-download cloud sync.
 - **1-Tap 3D Emulator & Firmware Center:** auto-configures PPSSPP, Dolphin, DuckStation, NetherSX2, and Eden Switch (including **Wi-Fi PC → Android Switch Firmware sync** and Handheld SPIR-V profiles).
 
 ---
@@ -82,9 +82,9 @@ Download titles &amp; 3D Pinball tables in **1 click** on Windows PC or queued s
 </p>
 
 - **📡 NebulaStream (`PC → Android` 60 FPS):** stream heavy PC emulators (Switch, PS2, PS3, Wii U) to your Android over Wi-Fi without using phone storage.
-- **📺 1-Click Livestreaming (No OBS needed):** stream straight to **YouTube Live, Twitch, TikTok Live, or Kick** from PC or Android.
-- **☀️ Pastel Daylight & 🌙 Obsidian OLED (60/120 FPS):** zero-blur UI built for touch (`Stick+D-Pad`), **Bluetooth/USB gamepads, and Android TV**.
-- **👥 Gamer Community, Official 📢 Announcements & Trophy Arena:** customizable gamer profiles, live online friends list, new admin-broadcast **📢 Anuncios** channel with live popups, 6-channel cross-platform chat with emoji reactions, weekly leaderboards, and **+3 PRO bonus days per friend referral** (up to 60 days).
+- **📺 1-Click Livestreaming (No OBS needed):** stream straight to **YouTube Live, Twitch, TikTok Live, or Kick** from PC or Android (strict `2.0s` keyframes + synced audio on `144Hz` displays).
+- **☀️ Pastel Daylight & 🌙 Obsidian OLED (60/120 FPS):** zero-blur UI built for touch (`Stick+D-Pad`), **Bluetooth/USB gamepads, and Android TV**, featuring **`🔥 Top Community`** picks and vibrant full-color **`🎬`** gameplay previews even on locked trial cards.
+- **👥 Gamer Community, Official 📢 Announcements with Clickable Links & Trophy Arena:** customizable gamer profiles, live online friends list, admin-broadcast **📢 Anuncios** channel with live popups, smart CTA buttons (YouTube, Telegram, web) and emoji reactions, plus 6-channel cross-platform chat and weekly leaderboards.
 
 ---
 
@@ -115,26 +115,26 @@ Click any thumbnail below to open the walkthrough directly on our YouTube channe
 
 ---
 
-## 🛡️ Safe Install, VirusTotal Scan (`0/63`) & `SHA-256` Checksums
+## 🛡️ Safe Install, VirusTotal Verification & `SHA-256` Checksums
 
 Because NebulaDeck OS is a multi-emulator frontend with cloud downloads and external emulator integration, **it is distributed outside Google Play Store**. Verify every binary before installing:
 
-### 🔍 Verified VirusTotal Report & Official Hashes (`v5.3.0 · Build 526`)
+### 🔍 Verified VirusTotal Report & Official Hashes (`v5.3.1 · Build 527`)
 
-- **Public VirusTotal Scan (Google):** [View Public Report ↗](https://www.virustotal.com/gui/file/fe5cf81cfb3599c5c024138435e8baa7fca19337104e7d4e34e53cc0f3ecaaae)
+- **Public VirusTotal Scan (Google):** [View Public Report ↗](https://www.virustotal.com/gui/file/6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d)
 
-| Official Release File (`v5.3.0 Build 526`) | Exact Size | `SHA-256` Checksum |
+| Official Release File (`v5.3.1 Build 527`) | Exact Size | `SHA-256` Checksum |
 | :--- | :---: | :--- |
-| **`NebulaDeck_Android_v5.3.0.apk`** *(Signed APK v2+v3)* | `15,790,830` B | `fe5cf81cfb3599c5c024138435e8baa7fca19337104e7d4e34e53cc0f3ecaaae` |
-| **`NebulaDeck_PC_v5.3.0_Installer.zip`** | `7,239,105` B | `c4e4c3e9a1962456590e7292b24e5851277e9415cb8648b6972d8ab389977be9` |
+| **`NebulaDeck_Android_v5.3.1.apk`** *(Signed APK v2+v3)* | `15,793,380` B | `6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d` |
+| **`NebulaDeck_PC_v5.3.1_Installer.zip`** | `7,242,991` B | `772f095898f2f903f74d0703e9e78a112bc4c8af69df907a9cec1502bd1f0099` |
 
 ### 📱 Android Installation Steps (Play Protect Notice)
 1. **Create a free account** at [nebuladeck.novuxia.com](https://nebuladeck.novuxia.com/?free=1) (includes 3 free games forever + a 48h PRO Welcome Pass to try 3 additional titles from any system).
-2. Download **`NebulaDeck_Android_v5.3.0.apk`** using Chrome (avoid in-app browsers inside Facebook/Instagram).
+2. Download **`NebulaDeck_Android_v5.3.1.apk`** using Chrome (avoid in-app browsers inside Facebook/Instagram).
 3. **Google Play Protect prompt:** like any sideloaded APK outside Play Store, Android displays a standard warning. Do **not** tap *"Got it"* → tap **`More details ⌄`** → **`Install anyway`**.
 
 ### 🖥️ Windows 10 / 11 PC Installation
-1. Download and extract **`NebulaDeck_PC_v5.3.0_Installer.zip`**.
+1. Download and extract **`NebulaDeck_PC_v5.3.1_Installer.zip`**.
 2. Run **`Instalar NebulaDeck.exe`** (if SmartScreen appears, click **`More info → Run anyway`**).
 
 ---
