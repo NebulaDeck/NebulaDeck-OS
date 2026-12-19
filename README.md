@@ -6,10 +6,10 @@
 
   <p>
     <a href="https://github.com/NebulaDeck/NebulaDeck-OS/releases/latest">
-      <img src="https://img.shields.io/badge/Release-v5.3.0%20(Build%20526)-2563eb?style=for-the-badge" alt="Release v5.3.0" />
+      <img src="https://img.shields.io/badge/Release-v5.3.1%20(Build%20527)-2563eb?style=for-the-badge" alt="Release v5.3.1" />
     </a>
-    <a href="https://www.virustotal.com/gui/file/fe5cf81cfb3599c5c024138435e8baa7fca19337104e7d4e34e53cc0f3ecaaae">
-      <img src="https://img.shields.io/badge/VirusTotal-0%20Detections%20Verified-10b981?style=for-the-badge" alt="VirusTotal Verified" />
+    <a href="https://www.virustotal.com/gui/file/6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d">
+      <img src="https://img.shields.io/badge/VirusTotal-SHA--256%20Verified-10b981?style=for-the-badge" alt="VirusTotal Verified" />
     </a>
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0ea5e9?style=for-the-badge" alt="Windows 10/11 x64" />
     <img src="https://img.shields.io/badge/Android-8.0%E2%80%9315%20ARM64%20%26%20TV-22c55e?style=for-the-badge" alt="Android ARM64 & TV" />
@@ -29,7 +29,7 @@
 
 ## 🎮 ¿Qué es NebulaDeck OS?
 
-**NebulaDeck OS (`v5.3.0`)** convierte tu **PC con Windows 10/11** y tu **celular, tablet o Android TV** en una consola retro y Pinball 3D completa **sin configuraciones técnicas**, lista para jugar con mando Xbox, PlayStation, Bluetooth o controles táctiles ergonómicos.
+**NebulaDeck OS (`v5.3.1`)** convierte tu **PC con Windows 10/11** y tu **celular, tablet o Android TV** en una consola retro y Pinball 3D completa **sin configuraciones técnicas**, lista para jugar con mando Xbox, PlayStation, Bluetooth o controles táctiles ergonómicos.
 
 Este repositorio oficial distribuye exclusivamente los **instaladores compilados verificados, documentación y tutoriales**. No contiene código fuente propietario ni distribuye ROMs, BIOS ni claves de consola.
 
@@ -70,7 +70,7 @@ Descargá juegos y mesas Pinball 3D en **1 clic** en PC o en cola secuencial en 
 </p>
 
 - Empezás en tu **PC de escritorio** y seguís exactamente donde dejaste desde el **celular** (y viceversa), conservando hasta **5 copias automáticas** en la nube.
-- **Juegos de tu Android → Bajar a PC:** sincronizá tu biblioteca móvil con tu PC en 1 clic.
+- **Espejo de Biblioteca `PC ↔ Android` en 1 clic:** nuevas pestañas **`📱 En mi Android`** (PC) y **`💻 En mi PC`** (Android) con botón **`⬇️ Bajar todos`** y sincronización automática tras cada descarga.
 - **Centro 1-Toque de Emuladores 3D y BIOS/Firmware:** autoconfigura PPSSPP, Dolphin, DuckStation, NetherSX2 y Eden Switch (incluyendo **transferencia de Firmware Switch por Wi-Fi PC → Android** para compatibilidad completa en títulos como *New Super Mario Bros. U Deluxe*).
 
 ---
@@ -82,9 +82,9 @@ Descargá juegos y mesas Pinball 3D en **1 clic** en PC o en cola secuencial en 
 </p>
 
 - **📡 NebulaStream (`PC → Android` 60 FPS):** transmití juegos pesados de PC (Switch, PS2, PS3, Wii U) al celular por Wi-Fi sin ocupar espacio en tu teléfono.
-- **📺 Directos en 1 Clic (Sin OBS):** transmití directo a **YouTube Live, Twitch, TikTok Live o Kick** desde tu PC o celular sin marca de agua.
-- **☀️ Modo Claro Pastel & 🌙 Oscuro OLED (60/120 FPS):** diseño ultraligero sin desenfoques pesados (`0` blur), pensado tanto para pantalla táctil (`Stick+Cruz`) como para **mandos Bluetooth/USB y Android TV**.
-- **👥 Comunidad NebulaSocial, Canal 📢 Anuncios & Arena Trofeos:** perfiles gamer personalizados, amigos online en tiempo real, nuevo canal oficial **📢 Anuncios** con popup en vivo y reacciones, chat PC ↔ Android en 6 grupos, retos semanales y **Referidos (+3 días PRO gratis acumulables hasta 60 días)** por cada amigo que instala y prueba su primer juego.
+- **📺 Directos en 1 Clic (Sin OBS):** transmití directo a **YouTube Live, Twitch, TikTok Live o Kick** desde tu PC o celular sin marca de agua (keyframes estrictos de `2.0s` y audio sincronizado para monitores `144Hz`).
+- **☀️ Modo Claro Pastel & 🌙 Oscuro OLED (60/120 FPS):** diseño ultraligero sin desenfoques pesados (`0` blur), pensado tanto para pantalla táctil (`Stick+Cruz`) como para **mandos Bluetooth/USB y Android TV**, con sección **`🔥 Top Comunidad`** y botón **`🎬`** de preview en color incluso en tarjetas de prueba.
+- **👥 Comunidad NebulaSocial, Canal 📢 Anuncios con Links Directos & Arena Trofeos:** perfiles gamer personalizados, amigos online en tiempo real, canal oficial **📢 Anuncios** con popups en vivo, enlaces clicables/botones inteligentes (YouTube, Telegram, web) y reacciones, más chat PC ↔ Android en 6 grupos y retos semanales.
 
 ---
 
@@ -119,22 +119,22 @@ Tocá cualquiera de las miniaturas para ver la guía paso a paso directo en nues
 
 Por su naturaleza de lanzador/frontend multi-emulador con tienda y emuladores externos, **NebulaDeck OS no se distribuye en Google Play Store**. Podés verificar la autenticidad e integridad de cada instalador antes de abrirlo:
 
-### 🔍 Escaneo Verificado y Hashes Oficiales (`v5.3.0 · Build 526`)
+### 🔍 Escaneo Verificado y Hashes Oficiales (`v5.3.1 · Build 527`)
 
-- **Reporte público en VirusTotal (Google):** [Ver análisis público oficial ↗](https://www.virustotal.com/gui/file/fe5cf81cfb3599c5c024138435e8baa7fca19337104e7d4e34e53cc0f3ecaaae)
+- **Reporte público en VirusTotal (Google):** [Ver análisis público oficial ↗](https://www.virustotal.com/gui/file/6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d)
 
-| Archivo Oficial (`v5.3.0 Build 526`) | Tamaño exacto | Huella criptográfica `SHA-256` |
+| Archivo Oficial (`v5.3.1 Build 527`) | Tamaño exacto | Huella criptográfica `SHA-256` |
 | :--- | :---: | :--- |
-| **`NebulaDeck_Android_v5.3.0.apk`** *(Firma digital APK v2+v3)* | `15.790.830` B | `fe5cf81cfb3599c5c024138435e8baa7fca19337104e7d4e34e53cc0f3ecaaae` |
-| **`NebulaDeck_PC_v5.3.0_Installer.zip`** | `7.239.105` B | `c4e4c3e9a1962456590e7292b24e5851277e9415cb8648b6972d8ab389977be9` |
+| **`NebulaDeck_Android_v5.3.1.apk`** *(Firma digital APK v2+v3)* | `15.793.380` B | `6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d` |
+| **`NebulaDeck_PC_v5.3.1_Installer.zip`** | `7.242.991` B | `772f095898f2f903f74d0703e9e78a112bc4c8af69df907a9cec1502bd1f0099` |
 
 ### 📱 Cómo instalar en Android sin trabas (3 toques)
 1. **Registrate gratis** en [nebuladeck.novuxia.com](https://nebuladeck.novuxia.com/?free=1) para activar tu usuario (incluye 3 juegos gratis para siempre + Pase de Bienvenida 48 hs para probar otros 3 juegos de cualquier consola).
-2. Descargá **`NebulaDeck_Android_v5.3.0.apk`** desde Chrome (si entraste desde Facebook o Instagram, tocá *Abrir en Chrome*).
+2. Descargá **`NebulaDeck_Android_v5.3.1.apk`** desde Chrome (si entraste desde Facebook o Instagram, tocá *Abrir en Chrome*).
 3. **Cartel de Google Play Protect:** como toda app que no se descarga desde Play Store, Android muestra un aviso preventivo. **NO toques *"Entendido"*** → tocá **`Más detalles ⌄`** y luego **`Instalar de todas formas`**.
 
 ### 🖥️ Cómo instalar en Windows 10 / 11 (PC)
-1. Descargá y descomprimí **`NebulaDeck_PC_v5.3.0_Installer.zip`**.
+1. Descargá y descomprimí **`NebulaDeck_PC_v5.3.1_Installer.zip`**.
 2. Ejecutá **`Instalar NebulaDeck.exe`** (si Windows SmartScreen muestra cartel azul por firma nueva, tocá **`Más información → Ejecutar de todas formas`**).
 3. El instalador prepara el entorno, controles y acceso directo en tu Escritorio automáticamente.
 
