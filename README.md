@@ -6,14 +6,14 @@
 
   <p>
     <a href="https://github.com/NebulaDeck/NebulaDeck-OS/releases/latest">
-      <img src="https://img.shields.io/badge/Release-v5.3.1%20(Build%20527)-2563eb?style=for-the-badge" alt="Release v5.3.1" />
+      <img src="https://img.shields.io/badge/Release-v5.4.6%20(PC%20%2B%20Android%20%2B%20TV%20%2B%20iOS%20%2B%20Mac)-2563eb?style=for-the-badge" alt="Release v5.4.6" />
     </a>
-    <a href="https://www.virustotal.com/gui/file/6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d">
+    <a href="https://www.virustotal.com/gui/file/e3f7ed782d8dcca96ba1e7da5878da284034b5f3414d5e3ec86ad8ad0d2393d4">
       <img src="https://img.shields.io/badge/VirusTotal-SHA--256%20Verified-10b981?style=for-the-badge" alt="VirusTotal Verified" />
     </a>
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0ea5e9?style=for-the-badge" alt="Windows 10/11 x64" />
-    <img src="https://img.shields.io/badge/Android-8.0%E2%80%9315%20ARM64%20%26%20TV-22c55e?style=for-the-badge" alt="Android ARM64 & TV" />
-    <img src="https://img.shields.io/badge/Online%20Netplay-60%20FPS%20%2B%20Voz-f59e0b?style=for-the-badge" alt="Online 60 FPS + Voz" />
+    <img src="https://img.shields.io/badge/Android%20%26%20TV-8.0%E2%80%9315%20ARM64-22c55e?style=for-the-badge" alt="Android ARM64 & TV" />
+    <img src="https://img.shields.io/badge/iPhone%20%2F%20iPad%20%26%20Mac-60%20FPS%20Cloud-a855f7?style=for-the-badge" alt="iPhone, iPad & Mac Cloud" />
   </p>
 
   <p>
@@ -29,9 +29,32 @@
 
 ## 🎮 ¿Qué es NebulaDeck OS?
 
-**NebulaDeck OS (`v5.3.1`)** convierte tu **PC con Windows 10/11** y tu **celular, tablet o Android TV** en una consola retro y Pinball 3D completa **sin configuraciones técnicas**, lista para jugar con mando Xbox, PlayStation, Bluetooth o controles táctiles ergonómicos.
+**NebulaDeck OS (`v5.4.6` Android/TV · `v5.4.4` PC · Consola Cloud `iOS` y `Mac`)** convierte tu **PC con Windows 10/11**, **celular o portátil Android (Anbernic / Retroid / Odin)**, **Android TV / Smart TV**, **iPhone / iPad** y **Mac** en una consola retro y Pinball 3D unificada **sin configuraciones técnicas**, lista para jugar con mando Xbox, PlayStation, Bluetooth, controles táctiles o **hasta 4 celulares vinculados por Wi-Fi como joysticks sin retraso**.
 
-Este repositorio oficial distribuye exclusivamente los **instaladores compilados verificados, documentación y tutoriales**. No contiene código fuente propietario ni distribuye ROMs, BIOS ni claves de consola.
+Este repositorio oficial distribuye exclusivamente los **instaladores compilados verificados, documentación, videos e imágenes oficiales**. No contiene código fuente propietario ni distribuye ROMs, BIOS ni claves de consola.
+
+---
+
+## 🚀 Novedades `v5.4.x` (TV + 4 Celulares Joystick, IA en Vivo, iPhone & Mac)
+
+<p align="center">
+  <img src="media/tv_4pads_es.jpg" alt="NebulaDeck Android TV + 4 Celulares como Joysticks Wi-Fi Sin Retraso" width="700" />
+</p>
+
+- **📺 Android TV / Smart TV + 4 Celulares como Joysticks (`1–3 ms`, cero retraso):** abrí NebulaDeck en tu tele (`Downloader Code: 1962590` o [nebuladeck.novuxia.com/tv](https://nebuladeck.novuxia.com/tv)), escaneá el código QR con hasta **4 iPhones o Android** en el mismo Wi-Fi (sin bajar apps extra) y jugá de a 4 en el sillón con botón *Pasar Mando*.
+- **🍎 Consola Cloud para iPhone / iPad y Mac (`60 FPS` sin App Store):** jugá 22 consolas con Cross-Save automático directo desde Safari en **[nebuladeck.novuxia.com/ios](https://nebuladeck.novuxia.com/ios/?lang=es)** o en Mac desde **[nebuladeck.novuxia.com/mac](https://nebuladeck.novuxia.com/mac)**, e incluso enviá la pantalla de tu Android a Mac/PC con **[nebuladeck.novuxia.com/pantalla](https://nebuladeck.novuxia.com/pantalla)** usando el celu como joystick puro (`0 ms`).
+
+<p align="center">
+  <img src="media/novedades_grid_es.jpg" alt="Nebula AI, Smart-Bench 60 FPS, Rebobinar 4s y Traductor en Vivo" width="700" />
+</p>
+
+- **✦ Burbuja Flotante Nebula AI:** copiloto gamer siempre en pantalla para encontrar juegos olvidados, trucos, jefes y Fatalities en 1 toque.
+- **🟢 Semáforo Smart-Bench 60 FPS + Joystick Abajo:** analiza tu equipo al instante y marca en verde los juegos que corren a 60 FPS; en celulares bajás los controles debajo de la pantalla para no tapar el juego.
+- **⏪ Modo Adulto (-4s Rebobinar + Traductor Offline en Vivo) & Consolas Portátiles:** volvé 4 segundos atrás en saltos difíciles, traducí pantallas en otro idioma al instante y jugá con detección automática de sticks físicos en **Anbernic, Retroid y Odin**.
+
+### 🎬 Video Showcase Completo (`v5.4+`)
+- ▶️ **[Ver / Descargar Video Showcase Completo `16:9` (Español con subtítulos EN)](media/nebuladeck_showcase_16x9.mp4)**
+- ▶️ **[Ver / Descargar Reel `9:16` (English)](media/nebuladeck_showcase_en_9x16.mp4)**
 
 ---
 
@@ -119,22 +142,22 @@ Tocá cualquiera de las miniaturas para ver la guía paso a paso directo en nues
 
 Por su naturaleza de lanzador/frontend multi-emulador con tienda y emuladores externos, **NebulaDeck OS no se distribuye en Google Play Store**. Podés verificar la autenticidad e integridad de cada instalador antes de abrirlo:
 
-### 🔍 Escaneo Verificado y Hashes Oficiales (`v5.3.1 · Build 527`)
+### 🔍 Escaneo Verificado y Hashes Oficiales (`v5.4.6` Android/TV · `v5.4.4` PC)
 
-- **Reporte público en VirusTotal (Google):** [Ver análisis público oficial ↗](https://www.virustotal.com/gui/file/6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d)
+- **Reporte público en VirusTotal (Google):** [Ver análisis público oficial ↗](https://www.virustotal.com/gui/file/e3f7ed782d8dcca96ba1e7da5878da284034b5f3414d5e3ec86ad8ad0d2393d4)
 
-| Archivo Oficial (`v5.3.1 Build 527`) | Tamaño exacto | Huella criptográfica `SHA-256` |
+| Archivo Oficial en Vivo | Tamaño exacto | Huella criptográfica `SHA-256` |
 | :--- | :---: | :--- |
-| **`NebulaDeck_Android_v5.3.1.apk`** *(Firma digital APK v2+v3)* | `15.793.380` B | `6b93aed5813a8459758474317dcb8e7b207047fe0957ba833ed01746e734103d` |
-| **`NebulaDeck_PC_v5.3.1_Installer.zip`** | `7.242.991` B | `772f095898f2f903f74d0703e9e78a112bc4c8af69df907a9cec1502bd1f0099` |
+| **`NebulaDeck_Android_v5.4.6.apk`** *(Firma digital APK v2+v3)* | `29.389.760` B | `e3f7ed782d8dcca96ba1e7da5878da284034b5f3414d5e3ec86ad8ad0d2393d4` |
+| **`NebulaDeck_PC_v5.4.4_Installer.zip`** | `7.555.341` B | `c8510d8120f51a1b8c4e305b1371ca0dc9e7f3cedd5dc428e4528639a202d774` |
 
 ### 📱 Cómo instalar en Android sin trabas (3 toques)
-1. **Registrate gratis** en [nebuladeck.novuxia.com](https://nebuladeck.novuxia.com/?free=1) para activar tu usuario (incluye 3 juegos gratis para siempre + Pase de Bienvenida 48 hs para probar otros 3 juegos de cualquier consola).
-2. Descargá **`NebulaDeck_Android_v5.3.1.apk`** desde Chrome (si entraste desde Facebook o Instagram, tocá *Abrir en Chrome*).
+1. **Registrate gratis** en [nebuladeck.novuxia.com](https://nebuladeck.novuxia.com/?free=1) para activar tu usuario (incluye 3 juegos gratis para siempre + Pase de Bienvenida 2 hs para probar cualquier consola).
+2. Descargá **`NebulaDeck_Android_v5.4.6.apk`** desde Chrome (si entraste desde Facebook o Instagram, tocá *Abrir en Chrome*).
 3. **Cartel de Google Play Protect:** como toda app que no se descarga desde Play Store, Android muestra un aviso preventivo. **NO toques *"Entendido"*** → tocá **`Más detalles ⌄`** y luego **`Instalar de todas formas`**.
 
 ### 🖥️ Cómo instalar en Windows 10 / 11 (PC)
-1. Descargá y descomprimí **`NebulaDeck_PC_v5.3.1_Installer.zip`**.
+1. Descargá y descomprimí **`NebulaDeck_PC_v5.4.4_Installer.zip`**.
 2. Ejecutá **`Instalar NebulaDeck.exe`** (si Windows SmartScreen muestra cartel azul por firma nueva, tocá **`Más información → Ejecutar de todas formas`**).
 3. El instalador prepara el entorno, controles y acceso directo en tu Escritorio automáticamente.
 
