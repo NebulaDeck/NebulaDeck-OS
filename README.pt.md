@@ -6,12 +6,12 @@
 
   <p>
     <a href="https://github.com/NebulaDeck/NebulaDeck-OS/releases/latest">
-      <img src="https://img.shields.io/badge/Android%20%26%20TV-v5.4.9%20(Build%20549)-22c55e?style=for-the-badge" alt="Android & TV v5.4.9" />
+      <img src="https://img.shields.io/badge/Android%20%26%20TV-v5.5.9%20(Build%20559)-22c55e?style=for-the-badge" alt="Android & TV v5.5.9" />
     </a>
     <a href="https://github.com/NebulaDeck/NebulaDeck-OS/releases/latest">
-      <img src="https://img.shields.io/badge/Windows%20PC-v5.4.8%20(Build%20546)-0ea5e9?style=for-the-badge" alt="Windows PC v5.4.8" />
+      <img src="https://img.shields.io/badge/Windows%20PC-v5.5.9%20(Build%20559)-0ea5e9?style=for-the-badge" alt="Windows PC v5.5.9" />
     </a>
-    <a href="https://www.virustotal.com/gui/file/64f183032c9df1c3a1216fc68b6cf4cf41999944a9e07f32e56aeef71762f23f">
+    <a href="https://www.virustotal.com/gui/file/7a83164dda9a804f0f50d77b9cf16daa9e3c5ba04475a5fb0188295fd7f4b61d">
       <img src="https://img.shields.io/badge/SHA--256-Verificado-10b981?style=for-the-badge" alt="SHA-256 Verified" />
     </a>
     <img src="https://img.shields.io/badge/iPhone%20%2F%20iPad%20%26%20Mac-60%20FPS%20Cloud-a855f7?style=for-the-badge" alt="iPhone, iPad & Mac Cloud" />
@@ -28,17 +28,18 @@
 
 ---
 
-## 🔥 Novo Coliseu, Desafios Diários e Semanais, NebulaGems e WhatsApp (`v5.4.9`)
+## 🔥 Novidades em `v5.5.9`: 6 Skins de Controle ao Vivo, Online por Dispositivo, Modo Frio, Coliseu e NebulaGems
 
 <p align="center">
   <img src="media/gif_04_coliseo_retos_wa.gif" alt="Tour animado NebulaDeck OS — Coliseu, Pódio 3:4, Desafios, NebulaGems, WhatsApp, PC e Android TV" width="860" />
 </p>
 
-- **🔥🏆 Novo Coliseu com Troféu em Chamas:** reúne **Desafios Diários**, **Desafio Semanal Oficial** e **Pódio 3:4 de Rankings Globais** com capas HD reais (`Jogados`, `Downloads`, `Horas` e `Troféus`).
-- **💎 NebulaGems e NebulaShop (Provas Verificadas em RAM):** ganhe diamantes reais jogando missões verificadas (+40 💎 desafio diário, +15 💎 sessão ativa, +25 💎 ecossistema e **Baú Sequência Dia 7 +100 💎**). Troque por **Modo Mestre 1-toque**, **Avatares e Molduras Animados em fogo 60 FPS**, **Títulos VIP** e **Skins de Controle QR**.
-- **📲 Botão do WhatsApp em Desafios Semanais e Diários:** desafie seus amigos no WhatsApp em 1 toque no **Android, Android TV, iPhone e PC Windows**.
+- **🛍️ 6 Skins de Controle ao Vivo + 21 Clássicos Modo Mestre (`RAM`):** *Arcade Gold*, *Titán Reactor*, *Atomic Purple*, *SNES*, *PS1* e *Héroe Carmesí* agora estilizam ao vivo o **controle na tela do Android**, o **Joystick QR Wi-Fi** e o **iOS/Web**, junto a **21 jogos Modo Mestre com trapaças em RAM**, avatares/molduras Ultra-HD animados a 60 FPS e **alerta luminoso de NebulaGems**.
+- **🟢 Jogadores Online + Ícone do Dispositivo:** veja todos os conectados com etiqueta da plataforma (`📺 TV Android`, `📱 Android`, `🍎 iPhone`, `💻 PC`, `🖥️ Mac`) e **Pódio Top 3 destacado** no Coliseu.
+- **❄️ Modo Frio (Anti-Aquecimento) + Limpeza de Cache em 1 Toque:** 60 Hz reais em telas de 120 Hz, menu pausado ao jogar e botão *Limpar Cache Temporário* (libera centenas de MB sem apagar jogos, BIOS ou saves).
+- **📺 Android TV, Tour Guiado de 7 Passos & Motor iPhone PS1/N64:** foco D-pad e contraste aprimorados na TV, tour interativo passo a passo, **downloads PS1 `.chd` resumíveis em blocos (`HTTP 206`) no iPhone** e otimizador de memória N64.
+- **🔥🏆 Coliseu Central, NebulaGems & WhatsApp:** ganhe diamantes em missões verificadas (+40 💎 diário, +15 💎 sessão ativa, +25 💎 ecossistema e **Baú Sequência Dia 7 +100 💎**) e desafie seus amigos no WhatsApp em 1 toque.
 - **🎨 Temas Escuro OLED e Claro Pastel:** contraste nítido em todos os cards e botões.
-- **🧭 Tour Guiado Interativo (Passo 1/7 a 7/7):** conheça todo o app em 30 segundos, com navegação D-pad completa na **Android TV / TV Sticks**.
 
 <p align="center">
   <img src="media/gif_v548_pt.gif" alt="Novidades animadas NebulaDeck OS — Front 120 FPS, Coliseu, NebulaShop e Perfil Gamer" width="760" />
@@ -66,6 +67,21 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="media/v559_online_devices.png" alt="Online com ícone de dispositivo" width="230"/><br/><sub><b>🟢 Online por Dispositivo (`TV / Android / iPhone / PC / Mac`)</b></sub></td>
+    <td align="center" width="50%"><img src="media/v559_tour_nebulashop.png" alt="Tour Guiado 7 passos no NebulaShop" width="230"/><br/><sub><b>🧭 Tour Guiado 7/7 · NebulaShop e Modo Mestre</b></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="media/v559_skin_arcade_gold.png" alt="Skin Arcade Gold ao Vivo" width="280"/><br/><sub><b>👑 Skin Arcade Gold ao Vivo</b></sub></td>
+    <td align="center" width="33%"><img src="media/v559_skin_titan_reactor.png" alt="Skin Titán Reactor ao Vivo" width="280"/><br/><sub><b>⚡ Skin Titán Reactor ao Vivo</b></sub></td>
+    <td align="center" width="33%"><img src="media/v559_android_tv_hub.png" alt="Android TV Loja e D-Pad" width="280"/><br/><sub><b>📺 Android TV · Foco D-Pad e Contraste</b></sub></td>
+  </tr>
+</table>
+
 ---
 
 ## 🎬 Vídeo Oficial do Ecossistema Completo
@@ -81,7 +97,7 @@
 
 ## 🎮 O que é o NebulaDeck OS?
 
-O **NebulaDeck OS (`v5.4.9` Android/TV · `v5.4.8` PC · Console Cloud `iOS` e `Mac`)** reúne **mais de 75.340 jogos clássicos e Pinball 3D em 46 consoles** em uma única conta sincronizada em tempo real — **sem configurar RetroArch, sem procurar arquivos BIOS e sem lotar o seu disco**.
+O **NebulaDeck OS (`v5.5.9` Android/TV e PC Windows · Console Cloud `iOS` e `Mac`)** reúne **mais de 75.340 jogos clássicos e Pinball 3D em 46 consoles** em uma única conta sincronizada em tempo real — **sem configurar RetroArch, sem procurar arquivos BIOS e sem lotar o seu disco**.
 
 Você começa no **PC Windows ou Mac**, continua no **iPhone ou iPad direto pelo navegador sem App Store** ([`/ios`](https://nebuladeck.novuxia.com/ios/?lang=pt)), ou segue no **Android, portátil (Anbernic / Retroid / Odin) ou Smart TV**, com **Cross-Save automático na nuvem (até 5 backups por jogo)**.
 
@@ -145,16 +161,16 @@ Por ser um frontend multiemulador com catálogo na nuvem e integração com emul
 
 | Arquivo Oficial ao Vivo | Tamanho Exato | Soma `SHA-256` |
 | :--- | :---: | :--- |
-| **`NebulaDeck_Android_v5.4.9.apk`** *(APK Assinado v2+v3 · Build 549)* | `29.487.015` B | `64f183032c9df1c3a1216fc68b6cf4cf41999944a9e07f32e56aeef71762f23f` |
-| **`NebulaDeck_PC_v5.4.8_Installer.zip`** *(Build 546)* | `7.621.190` B | `03fed7e5d4b123f77a4c76e185ff2bd3ebfa222ca28ddd683785908434d4b741` |
+| **`NebulaDeck_Android_v5.5.9.apk`** *(APK Assinado v2+v3 · Build 559)* | `29.541.284` B | `7a83164dda9a804f0f50d77b9cf16daa9e3c5ba04475a5fb0188295fd7f4b61d` |
+| **`NebulaDeck_PC_v5.5.9_Installer.zip`** *(Build 559)* | `7.631.961` B | `4dd7e52320206a64dcaa42a6a70e1cb0a53553135e0d68f6ea6b35878b298549` |
 
 ### 📱 Passo a Passo no Android (3 Toques)
 1. **Crie sua conta grátis** em [nebuladeck.novuxia.com/pt](https://nebuladeck.novuxia.com/pt?free=1).
-2. Baixe **`NebulaDeck_Android_v5.4.9.apk`** pelo Chrome (evite o navegador interno do Facebook/Instagram).
+2. Baixe **`NebulaDeck_Android_v5.5.9.apk`** pelo Chrome (evite o navegador interno do Facebook/Instagram).
 3. **Aviso do Google Play Protect:** como acontece com qualquer APK fora da Play Store, o Android exibirá um alerta padrão. **Não** toque em *"Entendi"* → toque em **`Mais detalhes ⌄`** → **`Instalar mesmo assim`**.
 
 ### 🖥️ Instalação no PC Windows 10 / 11
-1. Baixe e extraia **`NebulaDeck_PC_v5.4.8_Installer.zip`**.
+1. Baixe e extraia **`NebulaDeck_PC_v5.5.9_Installer.zip`**.
 2. Execute **`Instalar NebulaDeck.exe`** (se aparecer o SmartScreen do Windows, clique em **`Mais informações → Executar assim mesmo`**).
 
 ### 🍎 Jogar no iPhone, iPad ou Mac (Sem App Store)
